@@ -1,0 +1,9 @@
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+plotly>=5.22
+ortools>=9.10
+folium>=0.17
+streamlit-folium>=0.22
+ollama>=0.3.0
